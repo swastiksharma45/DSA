@@ -49,7 +49,7 @@ void mS(vector<int>&arr,int low,int high){
 void sort(){
     int n;
     cin>>n;
-     vector<int> nums(n);
+    vector<int> nums(n);
     for(int i=0;i<n;i++){
         cin>>nums[i];
     }
@@ -61,12 +61,12 @@ void sort(){
             }
         }
         swap(nums[i],nums[min]);
+        }
+        for(int i=0;i<n;i++){
+        cout<<nums[i]<<" ";}
     }
-    for(int i=0;i<n;i++){
-        cout<<nums[i]<<" ";
-    }
-}
 int main(){
     sort();
+    return 0;
 }
 
