@@ -53,15 +53,13 @@ void sort(){
     for(int i=0;i<n;i++){
         cin>>nums[i];
     }
-    for(int i=0;i<n;i++){
-        int min=i;
-        for(int j=i+1;j<n;j++){
-            if(nums[j]<nums[min]){
-                min=j;
-            }
+   for(int i=n-1;i>=0;i--){
+    for(int j=0;j<=i-1;j++){
+        if(nums[j]>nums[j+1]){
+            swap(nums[j],nums[j+1]);
         }
-        swap(nums[i],nums[min]);
-        }
+    }
+   }
         for(int i=0;i<n;i++){
         cout<<nums[i]<<" ";}
     }
